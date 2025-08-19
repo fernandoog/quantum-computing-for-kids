@@ -1,0 +1,41 @@
+# 🌟 Requisitos para Computación Cuántica para Niños 🌟
+
+# Dependencias principales de Python
+# (Python 3.8+ ya está incluido en la mayoría de sistemas)
+
+# Librerías estándar (incluidas con Python)
+# - time: Para efectos de narración
+# - random: Para simulaciones cuánticas
+# - subprocess: Para ejecutar comandos de cuQuantum
+# - sys: Para información del sistema
+# - os: Para operaciones del sistema
+
+# Dependencias opcionales para funcionalidad completa
+# (No son estrictamente necesarias para el funcionamiento básico)
+
+# Para experimentos con cuQuantum (requerido para experimentos reales)
+# - nv-quantum-benchmarks: Herramienta de benchmarks cuánticos
+# - cuquantum-python: Librería principal de cuQuantum
+
+# Para frontends cuánticos (opcional, para más funcionalidad)
+# - qiskit: Frontend de IBM para computación cuántica
+# - qiskit-aer: Simulador cuántico de Qiskit
+
+# Para visualizaciones mejoradas (opcional)
+# - matplotlib: Para gráficos y visualizaciones
+# - numpy: Para cálculos numéricos
+# - pandas: Para análisis de datos
+
+# Para desarrollo y testing (opcional)
+# - pytest: Para ejecutar tests
+# - black: Para formateo de código
+# - flake8: Para linting
+
+# Instalación recomendada:
+# 1. Instalar Python 3.8+ desde python.org
+# 2. Instalar cuQuantum siguiendo la guía oficial
+# 3. Instalar Qiskit: pip install qiskit qiskit-aer
+# 4. Para desarrollo: pip install matplotlib numpy pandas pytest black flake8
+
+# Nota: Este proyecto está diseñado para funcionar con dependencias mínimas
+# y proporcionar una experiencia educativa completa incluso sin todas las librerías opcionales.
